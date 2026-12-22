@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/main/v2.26/EkartFastHelper.apk",
-    "versionCode":  28,
-    "versionName":  "2.26",
-    "notes":  "v2.26: Instant 0-delay GitHub API OTA + hidden URL"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.27/EkartFastHelper.apk",
+    "versionCode":  29,
+    "versionName":  "2.27",
+    "notes":  "v2.27: 0-delay GitHub API OTA + hidden URL"
 }

@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.27/EkartFastHelper.apk",
-    "versionCode":  29,
-    "versionName":  "2.27",
-    "notes":  "v2.27: 0-delay GitHub API OTA + hidden URL"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.28/EkartFastHelper.apk",
+    "versionCode":  30,
+    "versionName":  "2.28",
+    "notes":  "v2.28: 3-Tab Pro UI, Telugu AI Voice Assistant, Custom Update Installer UI"
 }

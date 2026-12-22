@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/main/EkartFastHelper.apk",
-    "versionCode":  26,
-    "versionName":  "2.24",
-    "notes":  "Latest Ekart Fast Helper update (OTA enabled)"
+    "versionCode":  27,
+    "versionName":  "2.25",
+    "notes":  "v2.25: Hidden OTA update URL \u0026 cleaner App Updates card"
 }

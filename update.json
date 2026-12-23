@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.30/EkartFastHelper.apk",
-    "versionCode":  32,
-    "versionName":  "2.30",
-    "notes":  "v2.30: Main Stereo/Dolby Loudspeaker audio routing for Gemini Live Talk"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.31/EkartFastHelper.apk",
+    "versionCode":  33,
+    "versionName":  "2.31",
+    "notes":  "v2.31: Interactive Ekart Screen Voice Agent + Persistent HUD Live Talk"
 }

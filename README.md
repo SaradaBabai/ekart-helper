@@ -1,6 +1,6 @@
 # Ekart Fast Helper Updates
 
-Latest Release: **v2.31** (Build 33)
+Latest Release: **v2.32** (Build 34)
 
 - Manifest: `https://api.github.com/repos/SaradaBabai/ekart-helper/contents/update.json`
-- APK: `https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.31/EkartFastHelper.apk`
+- APK: `https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.32/EkartFastHelper.apk`

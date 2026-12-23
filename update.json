@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.31/EkartFastHelper.apk",
-    "versionCode":  33,
-    "versionName":  "2.31",
-    "notes":  "v2.31: Interactive Ekart Screen Voice Agent + Persistent HUD Live Talk"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.32/EkartFastHelper.apk",
+    "versionCode":  34,
+    "versionName":  "2.32",
+    "notes":  "v2.32: Full-Device Live Screen Reader, Any-App Launcher, Type \u0026 Tap Agent"
 }

@@ -1,0 +1,8 @@
+build/
+apk/
+ota/
+*.keystore
+*.jks
+serve_ota.ps1
+.DS_Store
+Thumbs.db

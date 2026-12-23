@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.34/EkartFastHelper.apk",
-    "versionCode":  36,
-    "versionName":  "2.34",
-    "notes":  "v2.34: Deterministic Auto-Scroll Payment \u0026 Date Calculator (scan_and_calculate)"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.35/EkartFastHelper.apk",
+    "versionCode":  37,
+    "versionName":  "2.35",
+    "notes":  "v2.35: Visual Amount + Transaction ID Highlight Overlay \u0026 Range Finder (under/above/exact)"
 }

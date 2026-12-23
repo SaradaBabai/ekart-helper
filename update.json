@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.36/EkartFastHelper.apk",
-    "versionCode":  38,
-    "versionName":  "2.36",
-    "notes":  "v2.36: Live AI Stability Overhaul (6 Unified Tools, Clean WS Setup, Tool Cancellation Guard, Auto-Reconnect \u0026 Diagnostics)"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.37/EkartFastHelper.apk",
+    "versionCode":  39,
+    "versionName":  "2.37",
+    "notes":  "v2.37: Jarvis Hands-Free Wake Word Service + Power Button Assist + Quick Settings Tile"
 }

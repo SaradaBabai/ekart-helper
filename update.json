@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.29/EkartFastHelper.apk",
-    "versionCode":  31,
-    "versionName":  "2.29",
-    "notes":  "v2.29: Real-time Gemini Live Talk (gemini-live-1) hands-free Telugu voice + tools"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.30/EkartFastHelper.apk",
+    "versionCode":  32,
+    "versionName":  "2.30",
+    "notes":  "v2.30: Main Stereo/Dolby Loudspeaker audio routing for Gemini Live Talk"
 }

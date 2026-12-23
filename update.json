@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.33/EkartFastHelper.apk",
-    "versionCode":  35,
-    "versionName":  "2.33",
-    "notes":  "v2.33: Crystal-Clear Telugu Mic Hearing (VOICE_RECOGNITION + AGC + VAD) + Permanent AI Memory"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.34/EkartFastHelper.apk",
+    "versionCode":  36,
+    "versionName":  "2.34",
+    "notes":  "v2.34: Deterministic Auto-Scroll Payment \u0026 Date Calculator (scan_and_calculate)"
 }

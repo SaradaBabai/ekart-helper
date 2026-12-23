@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.32/EkartFastHelper.apk",
-    "versionCode":  34,
-    "versionName":  "2.32",
-    "notes":  "v2.32: Full-Device Live Screen Reader, Any-App Launcher, Type \u0026 Tap Agent"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.33/EkartFastHelper.apk",
+    "versionCode":  35,
+    "versionName":  "2.33",
+    "notes":  "v2.33: Crystal-Clear Telugu Mic Hearing (VOICE_RECOGNITION + AGC + VAD) + Permanent AI Memory"
 }

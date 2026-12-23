@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.35/EkartFastHelper.apk",
-    "versionCode":  37,
-    "versionName":  "2.35",
-    "notes":  "v2.35: Visual Amount + Transaction ID Highlight Overlay \u0026 Range Finder (under/above/exact)"
+    "apkUrl":  "https://raw.githubusercontent.com/SaradaBabai/ekart-helper/v2.36/EkartFastHelper.apk",
+    "versionCode":  38,
+    "versionName":  "2.36",
+    "notes":  "v2.36: Live AI Stability Overhaul (6 Unified Tools, Clean WS Setup, Tool Cancellation Guard, Auto-Reconnect \u0026 Diagnostics)"
 }
